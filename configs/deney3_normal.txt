@@ -1,0 +1,27 @@
+//deney 3 karşılaştırma: aynı yapı normal modda
+//4 üretici ve 5 tüketici, hepsi 10 ms, A ve B tamponları 5
+//C1 ve C2 önce A'nın sonra B'nin kilidini, C3 ve C4 önce B'nin sonra A'nın kilidini istiyor (zıt sıra)
+//kilitlenme modunda tüketiciler ilk kilidi bırakmadan ikincisini istediği için kilitlenme oluşuyor
+//C5 sadece A'dan tüketiyor: döngüde olmayan ama kilitlenme yüzünden bloke olan thread örneği
+A[5]
+B[5]
+t:60
+mod:normal
+P1>A
+P2>A
+P3>B
+P4>B
+A>C1>B
+A>C2>B
+B>C3>A
+B>C4>A
+A>C5
+P1:10
+P2:10
+P3:10
+P4:10
+C1:10
+C2:10
+C3:10
+C4:10
+C5:10

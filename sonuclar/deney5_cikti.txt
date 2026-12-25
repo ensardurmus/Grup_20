@@ -1,0 +1,59 @@
+--------------YAPILANDIRMA--------------Calisma suresi : 60 sn
+Tampon A: boyut 5
+Tampon B: boyut 5
+P1   URETICI   girdi = - cikti = A aralik = 100 ms
+Mod: normal
+P2   URETICI   girdi = - cikti = A aralik = 100 ms
+Mod: normal
+C1   TUKETICI  girdi = A cikti = B aralik = 10 ms
+Mod: normal
+C2   TUKETICI  girdi = A cikti = B aralik = 10 ms
+Mod: normal
+C3   TUKETICI  girdi = B cikti = A aralik = 10 ms
+Mod: normal
+C4   TUKETICI  girdi = B cikti = A aralik = 10 ms
+Mod: normal
+C5   TUKETICI  girdi = B cikti = A aralik = 10 ms
+Mod: normal
+C6   TUKETICI  girdi = B cikti = A aralik = 10 ms
+Mod: normal
+C7   TUKETICI  girdi = B cikti = A aralik = 10 ms
+Mod: normal
+C8   TUKETICI  girdi = B cikti = A aralik = 10 ms
+Mod: normal
+C9   TUKETICI  girdi = A cikti = - aralik = 10 ms
+Mod: normal
+C10  TUKETICI  girdi = A cikti = - aralik = 10 ms
+Mod: normal
+----------------------
+Kaynak grafiği: döngüsel bağımlılık var (A -> B -> A)
+  -> normal modda tüketiciler aynı anda tek kilit tuttuğu için kilitlenme oluşmaz
+[ 60114.936 ms] izleyici sonlandı (0 kilitlenme tespit edildi)
+
+===== Özet =====
+id   üretilen tüketilen geri alma    kilit(ms)     veri(ms)   ort.(ms)  bloke(%)
+P1         599         0         0          0.1          0.0       0.00      0.0%
+P2         599         0         0          5.6          0.0       0.01      0.0%
+C1         599       599         0          2.6      53854.3      89.91     89.6%
+C2         599       599         0          1.4      53859.8      89.92     89.6%
+C3         200       200         0          0.4      57949.7     289.75     96.4%
+C4         200       200         0          0.3      57943.3     289.72     96.4%
+C5         200       200         0          0.9      57950.7     289.76     96.4%
+C6         200       200         0          0.2      57944.3     289.72     96.4%
+C7         199       199         0          0.3      57952.2     291.22     96.4%
+C8         199       199         0          0.2      57956.8     291.24     96.4%
+C9           0       599         0          2.1      53886.9      89.96     89.7%
+C10          0       599         0          0.8      53880.2      89.95     89.7%
+Tampon A: sonda 0 öğe kaldı, 86 kez kilit çekişmesi
+Tampon B: sonda 0 öğe kaldı, 41 kez kilit çekişmesi
+Toplam: 3594 üretildi, 3594 tüketildi, 0 tamponda kaldı
+Doğruluk kontrolü: BAŞARILI (üretilen = tüketilen + kalan)
+
+===== Performans Metrikleri =====
+Çalışma süresi           : 60.10 sn
+Verim (throughput)       : 59.8 öğe/sn (tüketilen)
+Ortalama bekleme süresi  : 117.53 ms/işlem (kilit 0.00 + veri 117.52)
+Ortalama bloke oranı     : 78.1% (thread başına)
+CPU kullanımı            : 0.7% (0.42 sn işlemci süresi)
+Kilitlenme sayısı        : 0
+Kilitlenme sıklığı       : 0.0 / dakika

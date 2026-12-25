@@ -1,0 +1,13 @@
+//deney 1: düşük yük
+//2 üretici ve 2 tüketici, hepsi 10 ms, A tamponu 6
+A[6]
+t:60
+mod:normal
+P1>A
+P2>A
+A>C1
+A>C2
+P1:10
+P2:10
+C1:10
+C2:10

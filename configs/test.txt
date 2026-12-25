@@ -1,0 +1,14 @@
+//adım 4 testi: kısa süre ve yavaş aralıklarla log'u okunabilir tutuyoruz
+A[3]
+B[2]
+t:2
+P1>A
+P2>A
+A>C1
+A>C2>B
+B>C3
+P1:100
+P2:150
+C1:400
+C2:300
+C3:200

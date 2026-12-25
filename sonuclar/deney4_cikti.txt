@@ -1,0 +1,62 @@
+--------------YAPILANDIRMA--------------Calisma suresi : 60 sn
+Tampon A: boyut 5
+P1   URETICI   girdi = - cikti = A aralik = 50 ms
+Mod: normal
+P2   URETICI   girdi = - cikti = A aralik = 50 ms
+Mod: normal
+P3   URETICI   girdi = - cikti = A aralik = 50 ms
+Mod: normal
+P4   URETICI   girdi = - cikti = A aralik = 50 ms
+Mod: normal
+C1   TUKETICI  girdi = A cikti = - aralik = 10 ms
+Mod: normal
+C2   TUKETICI  girdi = A cikti = - aralik = 10 ms
+Mod: normal
+C3   TUKETICI  girdi = A cikti = - aralik = 10 ms
+Mod: normal
+C4   TUKETICI  girdi = A cikti = - aralik = 10 ms
+Mod: normal
+C5   TUKETICI  girdi = A cikti = - aralik = 10 ms
+Mod: normal
+C6   TUKETICI  girdi = A cikti = - aralik = 10 ms
+Mod: normal
+C7   TUKETICI  girdi = A cikti = - aralik = 10 ms
+Mod: normal
+C8   TUKETICI  girdi = A cikti = - aralik = 10 ms
+Mod: normal
+C9   TUKETICI  girdi = A cikti = - aralik = 10 ms
+Mod: normal
+C10  TUKETICI  girdi = A cikti = - aralik = 10 ms
+Mod: normal
+----------------------
+Kaynak grafiği: döngüsel bağımlılık yok
+[ 60095.386 ms] izleyici sonlandı (0 kilitlenme tespit edildi)
+
+===== Özet =====
+id   üretilen tüketilen geri alma    kilit(ms)     veri(ms)   ort.(ms)  bloke(%)
+P1        1195         0         0          9.8          0.0       0.01      0.0%
+P2        1195         0         0         13.2          0.0       0.01      0.0%
+P3        1195         0         0         12.1          0.0       0.01      0.0%
+P4        1195         0         0         16.1          0.0       0.01      0.0%
+C1           0       479         0          2.6      55120.2     115.08     91.7%
+C2           0       478         0          2.7      55123.9     115.33     91.8%
+C3           0       478         0          2.1      55132.4     115.34     91.8%
+C4           0       478         0          3.2      55132.5     115.35     91.8%
+C5           0       478         0          1.6      55128.8     115.34     91.8%
+C6           0       478         0          4.4      55117.9     115.32     91.7%
+C7           0       477         0          1.7      55142.8     115.61     91.8%
+C8           0       477         0          1.5      55134.2     115.59     91.8%
+C9           0       479         0          2.1      55126.6     115.09     91.8%
+C10          0       478         0          2.0      55126.2     115.33     91.8%
+Tampon A: sonda 0 öğe kaldı, 712 kez kilit çekişmesi
+Toplam: 4780 üretildi, 4780 tüketildi, 0 tamponda kaldı
+Doğruluk kontrolü: BAŞARILI (üretilen = tüketilen + kalan)
+
+===== Performans Metrikleri =====
+Çalışma süresi           : 60.08 sn
+Verim (throughput)       : 79.6 öğe/sn (tüketilen)
+Ortalama bekleme süresi  : 57.67 ms/işlem (kilit 0.01 + veri 57.67)
+Ortalama bloke oranı     : 65.5% (thread başına)
+CPU kullanımı            : 1.0% (0.63 sn işlemci süresi)
+Kilitlenme sayısı        : 0
+Kilitlenme sıklığı       : 0.0 / dakika

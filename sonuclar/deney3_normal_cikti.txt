@@ -1,0 +1,50 @@
+--------------YAPILANDIRMA--------------Calisma suresi : 60 sn
+Tampon A: boyut 5
+Tampon B: boyut 5
+P1   URETICI   girdi = - cikti = A aralik = 10 ms
+Mod: normal
+P2   URETICI   girdi = - cikti = A aralik = 10 ms
+Mod: normal
+P3   URETICI   girdi = - cikti = B aralik = 10 ms
+Mod: normal
+P4   URETICI   girdi = - cikti = B aralik = 10 ms
+Mod: normal
+C1   TUKETICI  girdi = A cikti = B aralik = 10 ms
+Mod: normal
+C2   TUKETICI  girdi = A cikti = B aralik = 10 ms
+Mod: normal
+C3   TUKETICI  girdi = B cikti = A aralik = 10 ms
+Mod: normal
+C4   TUKETICI  girdi = B cikti = A aralik = 10 ms
+Mod: normal
+C5   TUKETICI  girdi = A cikti = - aralik = 10 ms
+Mod: normal
+----------------------
+Kaynak grafiği: döngüsel bağımlılık var (A -> B -> A)
+  -> normal modda tüketiciler aynı anda tek kilit tuttuğu için kilitlenme oluşmaz
+[ 60095.472 ms] izleyici sonlandı (0 kilitlenme tespit edildi)
+
+===== Özet =====
+id   üretilen tüketilen geri alma    kilit(ms)     veri(ms)   ort.(ms)  bloke(%)
+P1        2019         0         0         91.6      39099.0      19.41     65.2%
+P2        1984         0         0         80.7      39455.0      19.93     65.8%
+P3         928         0         0         17.8      50412.4      54.34     83.9%
+P4         931         0         0         11.3      50387.3      54.13     83.9%
+C1         910       911         0         15.1      50502.4      55.45     84.1%
+C2         910       911         0         16.7      50486.0      55.44     84.1%
+C3        1842      1843         0         77.2      40764.8      22.16     68.0%
+C4        1830      1831         0         82.0      40873.8      22.37     68.2%
+C5           0      5848         0         15.9          9.2       0.00      0.0%
+Tampon A: sonda 5 öğe kaldı, 2525 kez kilit çekişmesi
+Tampon B: sonda 5 öğe kaldı, 459 kez kilit çekişmesi
+Toplam: 11354 üretildi, 11344 tüketildi, 10 tamponda kaldı
+Doğruluk kontrolü: BAŞARILI (üretilen = tüketilen + kalan)
+
+===== Performans Metrikleri =====
+Çalışma süresi           : 60.08 sn
+Verim (throughput)       : 188.8 öğe/sn (tüketilen)
+Ortalama bekleme süresi  : 21.06 ms/işlem (kilit 0.02 + veri 21.04)
+Ortalama bloke oranı     : 67.0% (thread başına)
+CPU kullanımı            : 2.3% (1.41 sn işlemci süresi)
+Kilitlenme sayısı        : 0
+Kilitlenme sıklığı       : 0.0 / dakika
